@@ -1,4 +1,4 @@
-# Raziel Across Nosgoth R118
+# Raziel Across Nosgoth R119
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +6,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R118-Installer.zip and run Raziel R118 Setup.exe.
+2. Extract Raziel-R119-Installer.zip and run Raziel R119 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -47,9 +47,10 @@ It restores the files backed up during installation. Saves are preserved.
 Public test release. Full campaign coverage is still being tested. Mod source is GPL-3.0-or-later and is included as SOURCE.zip.
 Downloads and updates: https://github.com/nPoTo/raziel-across-nosgoth/releases
 
+NOSGOTH ATLAS
+Nosgoth Atlas: Press M or the right stick to open the world map. Select a region and press Enter for its detailed map. Esc returns to the world map. With the mod and the in-game compass enabled, the minimap takes the compass slot and previews connected rooms. F10 Off restores the original compass.
 
-## R117–R118
+## R119
 
-- Improved returning to an unfinished Kain fight and hiding the Ronin used underneath his model.
-- Kain waits for the opening scene to finish or be skipped before fighting.
-- Scene transitions clear his pending attacks and keep his remaining health for the fight.
+- Added Nosgoth Atlas with detailed region maps and a minimap that previews connected rooms.
+- F10 switches the minimap with the mod. Turning the mod off restores the original compass.

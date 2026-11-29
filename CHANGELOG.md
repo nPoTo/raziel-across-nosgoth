@@ -1,5 +1,10 @@
 # Changes by version
 
+## R119
+
+- Added Nosgoth Atlas with detailed region maps and a minimap that previews connected rooms.
+- F10 switches the minimap with the mod. Turning the mod off restores the original compass.
+
 ## R117–R118
 
 - Improved returning to an unfinished Kain fight and hiding the Ronin used underneath his model.
