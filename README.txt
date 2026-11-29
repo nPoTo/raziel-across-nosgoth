@@ -1,4 +1,4 @@
-RAZIEL ACROSS NOSGOTH — R119
+RAZIEL ACROSS NOSGOTH — R121
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +6,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R119-Installer.zip and run Raziel R119 Setup.exe.
+2. Extract Raziel-R121-Installer.zip and run Raziel R121 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -48,4 +48,4 @@ Public test release. Full campaign coverage is still being tested. Mod source is
 Downloads and updates: https://github.com/nPoTo/raziel-across-nosgoth/releases
 
 NOSGOTH ATLAS
-Nosgoth Atlas: Press M or the right stick to open the world map. Select a region and press Enter for its detailed map. Esc returns to the world map. With the mod and the in-game compass enabled, the minimap takes the compass slot and previews connected rooms. F10 Off restores the original compass.
+Nosgoth Atlas: Press M or the right stick to open the world map. Select a region, then press A on the controller or Enter on the keyboard. In the detailed map, move the view with the left stick and change height with D-pad Up/Down. Esc returns to the world map. With the mod and the in-game compass enabled, the minimap takes the compass slot and previews connected rooms. F10 Off restores the original compass.

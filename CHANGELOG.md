@@ -1,5 +1,10 @@
 # Changes by version
 
+## R121
+
+- A opens the selected region’s detailed Atlas map. Enter also works.
+- Use the left stick to move the detailed map and D-pad Up/Down to change height.
+
 ## R119
 
 - Added Nosgoth Atlas with detailed region maps and a minimap that previews connected rooms.
