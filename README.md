@@ -1,6 +1,6 @@
-# Raziel Across Nosgoth R121
+# Raziel Across Nosgoth R128
 
-Nosgoth Atlas adds detailed regional maps and a live minimap that follows Raziel and previews connected rooms. The minimap follows the mod’s F10 toggle.
+Nosgoth Atlas adds 2D and 3D regional maps and a live minimap. The minimap follows Raziel and shows connected passages. It works with F10 on or off while the in-game Compass setting is enabled.
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -8,7 +8,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R121-Installer.zip and run Raziel R121 Setup.exe.
+2. Extract Raziel-R128-Installer.zip and run Raziel R128 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -50,9 +50,15 @@ Public test release. Full campaign coverage is still being tested. Mod source is
 Downloads and updates: https://github.com/nPoTo/raziel-across-nosgoth/releases
 
 NOSGOTH ATLAS
-Nosgoth Atlas: Press M or the right stick to open the world map. Select a region, then press A on the controller or Enter on the keyboard. In the detailed map, move the view with the left stick and change height with D-pad Up/Down. Esc returns to the world map. With the mod and the in-game compass enabled, the minimap takes the compass slot and previews connected rooms. F10 Off restores the original compass.
+Nosgoth Atlas adds 2D and 3D regional maps and a live minimap. The minimap follows Raziel and shows connected passages. It works with F10 on or off while the in-game Compass setting is enabled.
+Open or close the world map with M or by clicking the left stick (L3). Highlight a region and press A or Enter to open its detailed map.
+Press Y or V to switch between 2D and 3D. Move the view with the left stick or arrow keys. Rotate and tilt in 3D with the right stick or IJKL.
+Zoom with RT/LT or +/−. Change height with D-pad Up/Down or Page Up/Page Down. The gold marker is Raziel and the blue diamonds mark passages.
 
-## R121
 
-- A opens the selected region’s detailed Atlas map. Enter also works.
-- Use the left stick to move the detailed map and D-pad Up/Down to change height.
+## R128
+
+- Switch between clearer 2D and rotatable 3D regional maps.
+- Zoom with the controller triggers. Opening a region plays the original map sound. Esc is available to the game.
+- The minimap works with the mod on or off when Compass is enabled.
+- The minimap reaches farther, draws smoother edges and keeps ramps visible as they change elevation. It refreshes more often as you move.

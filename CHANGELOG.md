@@ -1,5 +1,12 @@
 # Changes by version
 
+## R128
+
+- Switch between clearer 2D and rotatable 3D regional maps.
+- Zoom with the controller triggers. Opening a region plays the original map sound. Esc is available to the game.
+- The minimap works with the mod on or off when Compass is enabled.
+- The minimap reaches farther, draws smoother edges and keeps ramps visible as they change elevation. It refreshes more often as you move.
+
 ## R121
 
 - A opens the selected region’s detailed Atlas map. Enter also works.
