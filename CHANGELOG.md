@@ -1,5 +1,11 @@
 # Changes by version
 
+## R133
+
+- See tunnels and short walls in the new 3D Cutaway, with amber grate markers and pink dashed drop edges.
+- See all floors in both 2D and 3D. The floor in focus is bright and the others stay dimmed.
+- Both views open on Raziel’s floor in his region. Switch floors with D-pad Up/Down or Page Up/Page Down. The selection carries over when switching views.
+
 ## R128
 
 - Switch between clearer 2D and rotatable 3D regional maps.

@@ -1,4 +1,4 @@
-RAZIEL ACROSS NOSGOTH — R128
+RAZIEL ACROSS NOSGOTH — R133
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +6,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R128-Installer.zip and run Raziel R128 Setup.exe.
+2. Extract Raziel-R133-Installer.zip and run Raziel R133 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -51,4 +51,5 @@ NOSGOTH ATLAS
 Nosgoth Atlas adds 2D and 3D regional maps and a live minimap. The minimap follows Raziel and shows connected passages. It works with F10 on or off while the in-game Compass setting is enabled.
 Open or close the world map with M or by clicking the left stick (L3). Highlight a region and press A or Enter to open its detailed map.
 Press Y or V to switch between 2D and 3D. Move the view with the left stick or arrow keys. Rotate and tilt in 3D with the right stick or IJKL.
-Zoom with RT/LT or +/−. Change height with D-pad Up/Down or Page Up/Page Down. The gold marker is Raziel and the blue diamonds mark passages.
+Zoom with RT/LT or +/−. Both views start on Raziel’s floor in his region. Select a different floor with D-pad Up/Down or Page Up/Page Down. The selected floor is bright, and the other floors are dimmed. Your selection carries over when you switch between 2D and 3D.
+In 3D Cutaway, short walls define the tunnels. Amber marks show grates and pink dashes mark steep drop edges. The gold marker is Raziel and the blue diamonds mark passages.
