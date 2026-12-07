@@ -1,5 +1,9 @@
 # Changes by version
 
+## R134
+
+- Fixed a startup issue that could leave F10 stuck at “Loading Resources / Activation Queued” after choosing Soul Reaver 1 from the game menu.
+
 ## R133
 
 - See tunnels and short walls in the new 3D Cutaway, with amber grate markers and pink dashed drop edges.

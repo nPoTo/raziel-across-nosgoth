@@ -1,4 +1,4 @@
-RAZIEL ACROSS NOSGOTH — R133
+RAZIEL ACROSS NOSGOTH — R134
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +6,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R133-Installer.zip and run Raziel R133 Setup.exe.
+2. Extract Raziel-R134-Installer.zip and run Raziel R134 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.

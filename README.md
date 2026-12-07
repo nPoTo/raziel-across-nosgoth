@@ -1,4 +1,4 @@
-# Raziel Across Nosgoth R133
+# Raziel Across Nosgoth R134
 
 Nosgoth Atlas adds 2D and 3D regional maps and a live minimap. The minimap follows Raziel and shows connected passages. It works with F10 on or off while the in-game Compass setting is enabled.
 
@@ -8,7 +8,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R133-Installer.zip and run Raziel R133 Setup.exe.
+2. Extract Raziel-R134-Installer.zip and run Raziel R134 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -58,8 +58,7 @@ In 3D Cutaway, short walls define the tunnels. Amber marks show grates and pink 
 
 
 
-## R133
 
-- See tunnels and short walls in the new 3D Cutaway, with amber grate markers and pink dashed drop edges.
-- See all floors in both 2D and 3D. The floor in focus is bright and the others stay dimmed.
-- Both views open on Raziel’s floor in his region. Switch floors with D-pad Up/Down or Page Up/Page Down. The selection carries over when switching views.
+## R134
+
+- Fixed a startup issue that could leave F10 stuck at “Loading Resources / Activation Queued” after choosing Soul Reaver 1 from the game menu.
