@@ -1,4 +1,4 @@
-RAZIEL ACROSS NOSGOTH — R134
+RAZIEL ACROSS NOSGOTH — R136
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +6,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R134-Installer.zip and run Raziel R134 Setup.exe.
+2. Extract Raziel-R136-Installer.zip and run Raziel R136 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -16,6 +16,7 @@ F10 — mod On/Off. F7 — guide. F6 — Reaver On/Off.
 F9 — save your current powers, HP and mana, then grant everything. Press again to restore.
 Attack — X / left click. Lift or air slam — Y / right click.
 Lock — hold LB / Shift. Dodge — direction + LB + A / direction + Shift + Space.
+Precise telekinesis (mod On): click middle mouse / R3 to aim, move mouse / right stick, click again to shoot.
 Telekinesis — B / F. Feed or finish a stunned enemy — RB / E.
 Change sword — D-pad Left/Right / Z and X. Glyph menu — View / Tab.
 Quick realm shift — D-pad Down, release, then A. Use a portal to return to Material.

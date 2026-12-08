@@ -1,5 +1,10 @@
 # Changes by version
 
+## R135–R136
+
+- Added precise telekinesis with middle mouse or R3. Click once to aim, move the mouse or right stick, then click again to fire.
+- Fixed the map opening from the aiming click. Use M or L3 for the map.
+
 ## R134
 
 - Fixed a startup issue that could leave F10 stuck at “Loading Resources / Activation Queued” after choosing Soul Reaver 1 from the game menu.
