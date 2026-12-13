@@ -1,5 +1,12 @@
 # Changes by version
 
+## R139
+
+- Removed repeated parameter lookups when drawing the Reaver and its effects.
+- Keeps the R138 144 FPS limit and the physical-weapon and door fixes.
+
+This is a small rendering cleanup. A fix for the reported large FPS drop after activation has not yet been confirmed.
+
 ## R137–R138
 
 - Added a 144 FPS limit, including menus and F10 Off. It works as part of the installed mod without a driver profile.

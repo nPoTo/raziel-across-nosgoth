@@ -1,4 +1,4 @@
-RAZIEL ACROSS NOSGOTH — R138
+RAZIEL ACROSS NOSGOTH — R139
 
 FRAME RATE
 The installed mod limits rendering to 144 FPS, including menus and F10 Off. Slower frames and V-Sync are left intact.
@@ -9,7 +9,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R138-Installer.zip and run Raziel R138 Setup.exe.
+2. Extract Raziel-R139-Installer.zip and run Raziel R139 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -66,3 +66,11 @@ In 3D Cutaway, short walls define the tunnels. Amber marks show grates and pink 
 - Improved door interaction from both sides.
 
 The creator confirmed the frame cap. The physical-weapon and door fixes passed focused regression checks; their original in-game scenarios still need confirmation. Full campaign coverage is still being tested.
+
+
+## R139
+
+- Removed repeated parameter lookups when drawing the Reaver and its effects.
+- Keeps the R138 144 FPS limit and the physical-weapon and door fixes.
+
+This is a small rendering cleanup. A fix for the reported large FPS drop after activation has not yet been confirmed.
