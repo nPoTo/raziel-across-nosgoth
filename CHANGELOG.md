@@ -1,5 +1,11 @@
 # Changes by version
 
+## R137–R138
+
+- Added a 144 FPS limit, including menus and F10 Off. It works as part of the installed mod without a driver profile.
+- Added a fix for reported unwanted flight after picking up or fighting with two-handed weapons.
+- Improved door interaction from both sides.
+
 ## R135–R136
 
 - Added precise telekinesis with middle mouse or R3. Click once to aim, move the mouse or right stick, then click again to fire.

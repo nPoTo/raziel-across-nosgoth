@@ -1,4 +1,7 @@
-RAZIEL ACROSS NOSGOTH — R136
+RAZIEL ACROSS NOSGOTH — R138
+
+FRAME RATE
+The installed mod limits rendering to 144 FPS, including menus and F10 Off. Slower frames and V-Sync are left intact.
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -6,7 +9,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R136-Installer.zip and run Raziel R136 Setup.exe.
+2. Extract Raziel-R138-Installer.zip and run Raziel R138 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -54,3 +57,12 @@ Open or close the world map with M or by clicking the left stick (L3). Highlight
 Press Y or V to switch between 2D and 3D. Move the view with the left stick or arrow keys. Rotate and tilt in 3D with the right stick or IJKL.
 Zoom with RT/LT or +/−. Both views start on Raziel’s floor in his region. Select a different floor with D-pad Up/Down or Page Up/Page Down. The selected floor is bright, and the other floors are dimmed. Your selection carries over when you switch between 2D and 3D.
 In 3D Cutaway, short walls define the tunnels. Amber marks show grates and pink dashes mark steep drop edges. The gold marker is Raziel and the blue diamonds mark passages.
+
+
+## R137–R138
+
+- Added a 144 FPS limit, including menus and F10 Off. It works as part of the installed mod without a driver profile.
+- Added a fix for reported unwanted flight after picking up or fighting with two-handed weapons.
+- Improved door interaction from both sides.
+
+The creator confirmed the frame cap. The physical-weapon and door fixes passed focused regression checks; their original in-game scenarios still need confirmation. Full campaign coverage is still being tested.

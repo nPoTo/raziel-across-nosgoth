@@ -1,6 +1,9 @@
-# Raziel Across Nosgoth R136
+# Raziel Across Nosgoth R138
 
 Nosgoth Atlas adds 2D and 3D regional maps and a live minimap. The minimap follows Raziel and shows connected passages. It works with F10 on or off while the in-game Compass setting is enabled.
+
+FRAME RATE
+The installed mod limits rendering to 144 FPS, including menus and F10 Off. Slower frames and V-Sync are left intact.
 
 REQUIRES
 Windows 10/11 x64, Soul Reaver 1 & 2 Remastered, and Defiance Remastered.
@@ -8,7 +11,7 @@ Keep both games installed. Defiance does not need to run.
 
 INSTALL OR UPDATE
 1. Close both games.
-2. Extract Raziel-R136-Installer.zip and run Raziel R136 Setup.exe.
+2. Extract Raziel-R138-Installer.zip and run Raziel R138 Setup.exe.
 3. Choose your Soul Reaver and Defiance installation folders. Click Next, Install, Finish.
 4. Start SR1 through Steam, SRX.exe or your shortcut, load a save and press F10.
    Allow the first resource loading to finish. F7 opens the guide and Combo controls.
@@ -65,3 +68,12 @@ In 3D Cutaway, short walls define the tunnels. Amber marks show grates and pink 
 
 - Added precise telekinesis with middle mouse or R3. Click once to aim, move the mouse or right stick, then click again to fire.
 - Fixed the map opening from the aiming click. Use M or L3 for the map.
+
+
+## R137–R138
+
+- Added a 144 FPS limit, including menus and F10 Off. It works as part of the installed mod without a driver profile.
+- Added a fix for reported unwanted flight after picking up or fighting with two-handed weapons.
+- Improved door interaction from both sides.
+
+The creator confirmed the frame cap. The physical-weapon and door fixes passed focused regression checks; their original in-game scenarios still need confirmation. Full campaign coverage is still being tested.
